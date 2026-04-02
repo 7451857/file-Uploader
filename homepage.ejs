@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #form{
+        width: 400px;
+        height: 200px;
+        margin: auto;
+        margin-top: 10px;
+        text-align: center;
+        padding-top: 50px;
+        border-radius: 10px;
+    }
+    button{
+        padding: 10px 20px;
+        background-color: white;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+    input{
+        padding: 10px;
+        border: none;  
+    }
+    button:hover{
+        background-color: rgb(96, 75, 232);
+    }
+    h4{
+        text-align: center;
+        margin-top: 90px;
+    }
+</style>
+<body>
+    <h4>Welcome to the Image Upload Page</h4>
+    <div  id="form"style="background-color: rgb(71, 71, 248);" >
+    <form action="/uploads" method="POST" enctype="multipart/form-data">
+        <input type="file" name="profileImage"><br><br>
+        <button type="submit">Submit</button> 
+    </form>
+    </div>
+</body>
+</html>
